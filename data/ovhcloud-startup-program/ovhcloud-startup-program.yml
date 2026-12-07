@@ -1,0 +1,11 @@
+name: "OVHcloud Startup Program"
+description: "OVHcloud's startup program page for early-stage companies using its cloud infrastructure."
+source_url: "https://startup.ovhcloud.com/en/"
+category: "Cloud & Infrastructure Credits"
+tags:
+  - "startups"
+  - "credits"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/startup.ovhcloud.com.ico"
+markdown: "## Details\n\n- Vendor: OVHcloud\n\n## Links\n\n- Website: <https://startup.ovhcloud.com/en/>\n"
+updated_at: "2026-12-07 17:26"

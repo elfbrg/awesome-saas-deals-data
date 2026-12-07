@@ -1,0 +1,11 @@
+name: "Miro for Education"
+description: "Miro offers educators and students a free education plan for online whiteboarding."
+source_url: "https://miro.com/education-whiteboard/"
+category: "Education & Student Offers"
+tags:
+  - "students"
+  - "free-plan"
+  - "collaboration"
+icon_url: "https://icons.duckduckgo.com/ip3/miro.com.ico"
+markdown: "## Details\n\n- Offer: Free Educator plan\n- Vendor: Miro\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://miro.com/education-whiteboard/>\n"
+updated_at: "2026-12-07 17:26"

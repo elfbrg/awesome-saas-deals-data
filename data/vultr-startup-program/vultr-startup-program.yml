@@ -1,0 +1,11 @@
+name: "Vultr Startup Program"
+description: "Vultr's program for startups."
+source_url: "https://www.vultr.com/startup/"
+category: "Cloud & Infrastructure Credits"
+tags:
+  - "startups"
+  - "credits"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.vultr.com.ico"
+markdown: "## Details\n\n- Vendor: Vultr\n\n## Links\n\n- Website: <https://www.vultr.com/startup/>\n"
+updated_at: "2026-12-07 17:26"

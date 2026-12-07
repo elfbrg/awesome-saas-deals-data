@@ -1,0 +1,11 @@
+name: "JetBrains Student Pack"
+description: "JetBrains' free student pack for its developer tools."
+source_url: "https://www.jetbrains.com/academy/student-pack/"
+category: "Education & Student Offers"
+tags:
+  - "students"
+  - "free-plan"
+  - "developer-tools"
+icon_url: "https://icons.duckduckgo.com/ip3/www.jetbrains.com.ico"
+markdown: "## Details\n\n- Who qualifies: Students\n- Vendor: JetBrains\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://www.jetbrains.com/academy/student-pack/>\n"
+updated_at: "2026-12-07 17:26"

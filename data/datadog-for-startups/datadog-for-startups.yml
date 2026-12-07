@@ -1,0 +1,11 @@
+name: "Datadog for Startups"
+description: "Datadog offers startups credits for its monitoring platform for the first year of use."
+source_url: "https://www.datadoghq.com/partner/datadog-for-startups/"
+category: "Startup Programs & Credits"
+tags:
+  - "startups"
+  - "credits"
+  - "monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/www.datadoghq.com.ico"
+markdown: "## Details\n\n- Offer: A year of Datadog, up to $100k in credits\n- Vendor: Datadog\n\n## Links\n\n- Website: <https://www.datadoghq.com/partner/datadog-for-startups/>\n"
+updated_at: "2026-12-07 17:26"

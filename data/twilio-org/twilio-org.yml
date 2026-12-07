@@ -1,0 +1,11 @@
+name: "Twilio.org"
+description: "Twilio.org gives nonprofits discounts and credits on communication products."
+source_url: "https://www.twilio.org/en-us"
+category: "Nonprofit Programs"
+tags:
+  - "nonprofits"
+  - "credits"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.twilio.org.ico"
+markdown: "## Details\n\n- Offer: Discounts and credits on Twilio products\n- Vendor: Twilio\n\n## Links\n\n- Website: <https://www.twilio.org/en-us>\n"
+updated_at: "2026-12-07 17:26"

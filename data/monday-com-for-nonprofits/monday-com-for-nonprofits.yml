@@ -1,0 +1,11 @@
+name: "monday.com for Nonprofits"
+description: "monday.com's nonprofit program offers 10 free seats on its work platform."
+source_url: "https://monday.com/w/nonprofits"
+category: "Nonprofit Programs"
+tags:
+  - "nonprofits"
+  - "free-plan"
+  - "project-management"
+icon_url: "https://icons.duckduckgo.com/ip3/monday.com.ico"
+markdown: "## Details\n\n- Offer: 10 free seats\n- Vendor: monday.com\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://monday.com/w/nonprofits>\n"
+updated_at: "2026-12-07 17:26"

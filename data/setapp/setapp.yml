@@ -1,0 +1,10 @@
+name: "Setapp"
+description: "A subscription that bundles Mac and iOS apps under one plan."
+source_url: "https://setapp.com/"
+category: "Deal Marketplaces"
+tags:
+  - "marketplace"
+  - "subscription"
+icon_url: "https://icons.duckduckgo.com/ip3/setapp.com.ico"
+markdown: "## Details\n\n- Vendor: MacPaw\n\n## Links\n\n- Website: <https://setapp.com/>\n"
+updated_at: "2026-12-07 17:26"

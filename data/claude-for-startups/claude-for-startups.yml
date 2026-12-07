@@ -1,0 +1,12 @@
+name: "Claude for Startups"
+description: "Anthropic's program for startups building with Claude. The program page lists eligibility and benefits."
+source_url: "https://claude.com/programs/startups"
+category: "AI & API Credits"
+tags:
+  - "startups"
+  - "credits"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/claude.com.ico"
+markdown: "## Details\n\n- Vendor: Anthropic\n\n## Links\n\n- Website: <https://claude.com/programs/startups>\n"
+updated_at: "2026-12-07 17:26"

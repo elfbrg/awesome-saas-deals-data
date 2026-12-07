@@ -1,0 +1,10 @@
+name: "Mercury Perks"
+description: "Credits and discounts on software offered through Mercury's perks page."
+source_url: "https://mercury.com/perks"
+category: "Deal Marketplaces"
+tags:
+  - "marketplace"
+  - "credits"
+icon_url: "https://icons.duckduckgo.com/ip3/mercury.com.ico"
+markdown: "## Details\n\n- Who qualifies: Mercury customers\n- Vendor: Mercury\n\n## Links\n\n- Website: <https://mercury.com/perks>\n"
+updated_at: "2026-12-07 17:26"

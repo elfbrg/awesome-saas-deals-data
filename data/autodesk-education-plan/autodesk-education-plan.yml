@@ -1,0 +1,10 @@
+name: "Autodesk Education Plan"
+description: "Autodesk gives eligible students and educators free single-user access to its software for one year of educational use."
+source_url: "https://www.autodesk.com/education/edu-software/overview"
+category: "Education & Student Offers"
+tags:
+  - "students"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.autodesk.com.ico"
+markdown: "## Details\n\n- Offer: Free one-year single-user access\n- Who qualifies: Eligible students and educators\n- Vendor: Autodesk\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://www.autodesk.com/education/edu-software/overview>\n"
+updated_at: "2026-12-07 17:26"

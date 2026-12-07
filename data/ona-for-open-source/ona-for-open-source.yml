@@ -1,0 +1,11 @@
+name: "Ona for Open Source"
+description: "Ona (formerly Gitpod) offers monthly free credits for open source work."
+source_url: "https://ona.com/open-source"
+category: "Open-Source Project Programs"
+tags:
+  - "open-source"
+  - "credits"
+  - "developer-tools"
+icon_url: "https://icons.duckduckgo.com/ip3/ona.com.ico"
+markdown: "## Details\n\n- Offer: Up to $200 in monthly free credits\n- Who qualifies: Maintainers and contributors\n- Vendor: Ona\n\n## Links\n\n- Website: <https://ona.com/open-source>\n"
+updated_at: "2026-12-07 17:26"

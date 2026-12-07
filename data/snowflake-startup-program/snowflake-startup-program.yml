@@ -1,0 +1,11 @@
+name: "Snowflake Startup Program"
+description: "Snowflake's program for startups building on its data platform."
+source_url: "https://www.snowflake.com/en/startups/"
+category: "Startup Programs & Credits"
+tags:
+  - "startups"
+  - "credits"
+  - "database"
+icon_url: "https://icons.duckduckgo.com/ip3/www.snowflake.com.ico"
+markdown: "## Details\n\n- Vendor: Snowflake\n\n## Links\n\n- Website: <https://www.snowflake.com/en/startups/>\n"
+updated_at: "2026-12-07 17:26"

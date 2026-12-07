@@ -1,0 +1,11 @@
+name: "DigitalOcean Open Source"
+description: "DigitalOcean's program supporting open source projects with cloud credits."
+source_url: "https://www.digitalocean.com/open-source"
+category: "Open-Source Project Programs"
+tags:
+  - "open-source"
+  - "credits"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.digitalocean.com.ico"
+markdown: "## Details\n\n- Vendor: DigitalOcean\n\n## Links\n\n- Website: <https://www.digitalocean.com/open-source>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,10 @@
+name: "Crowdin for Open Source"
+description: "Crowdin's license request for open source localization."
+source_url: "https://crowdin.com/product/for-open-source"
+category: "Open-Source Project Programs"
+tags:
+  - "open-source"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/crowdin.com.ico"
+markdown: "## Details\n\n- Vendor: Crowdin\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://crowdin.com/product/for-open-source>\n"
+updated_at: "2026-12-07 17:26"

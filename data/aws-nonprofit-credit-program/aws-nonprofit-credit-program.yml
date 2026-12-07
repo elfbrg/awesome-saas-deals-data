@@ -1,0 +1,11 @@
+name: "AWS Nonprofit Credit Program"
+description: "AWS's program offering credits to eligible nonprofit organizations."
+source_url: "https://aws.amazon.com/government-education/nonprofits/nonprofit-credit-program/"
+category: "Nonprofit Programs"
+tags:
+  - "nonprofits"
+  - "credits"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/aws.amazon.com.ico"
+markdown: "## Details\n\n- Vendor: Amazon Web Services\n\n## Links\n\n- Website: <https://aws.amazon.com/government-education/nonprofits/nonprofit-credit-program/>\n"
+updated_at: "2026-12-07 17:26"

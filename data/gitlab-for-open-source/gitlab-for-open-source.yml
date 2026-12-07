@@ -1,0 +1,11 @@
+name: "GitLab for Open Source"
+description: "GitLab's program for open source projects."
+source_url: "https://about.gitlab.com/solutions/open-source/"
+category: "Open-Source Project Programs"
+tags:
+  - "open-source"
+  - "free-plan"
+  - "devops"
+icon_url: "https://icons.duckduckgo.com/ip3/about.gitlab.com.ico"
+markdown: "## Details\n\n- Vendor: GitLab\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://about.gitlab.com/solutions/open-source/>\n"
+updated_at: "2026-12-07 17:26"

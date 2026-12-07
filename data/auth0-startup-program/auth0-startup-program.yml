@@ -1,0 +1,11 @@
+name: "Auth0 Startup Program"
+description: "Auth0 gives qualifying startups a year of its B2B Professional plan for identity and login."
+source_url: "https://auth0.com/startups"
+category: "Startup Programs & Credits"
+tags:
+  - "startups"
+  - "free-plan"
+  - "authentication"
+icon_url: "https://icons.duckduckgo.com/ip3/auth0.com.ico"
+markdown: "## Details\n\n- Offer: One year of the B2B Professional plan free\n- Who qualifies: Venture-backed, under $5M funding, under $1M ARR, less than two years from incorporation\n- Vendor: Auth0\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://auth0.com/startups>\n"
+updated_at: "2026-12-07 17:26"

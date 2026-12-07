@@ -1,0 +1,11 @@
+name: "MongoDB for Startups"
+description: "MongoDB's startup program offers Atlas credits, Voyage AI tokens and technical support."
+source_url: "https://www.mongodb.com/solutions/startups"
+category: "Cloud & Infrastructure Credits"
+tags:
+  - "startups"
+  - "credits"
+  - "database"
+icon_url: "https://icons.duckduckgo.com/ip3/www.mongodb.com.ico"
+markdown: "## Details\n\n- Vendor: MongoDB\n\n## Links\n\n- Website: <https://www.mongodb.com/solutions/startups>\n"
+updated_at: "2026-12-07 17:26"

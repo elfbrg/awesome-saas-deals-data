@@ -1,0 +1,10 @@
+name: "Linear for Startups"
+description: "Linear's startup program page explains what early-stage companies get on the issue tracker and how to apply."
+source_url: "https://linear.app/startups"
+category: "Startup Programs & Credits"
+tags:
+  - "startups"
+  - "project-management"
+icon_url: "https://icons.duckduckgo.com/ip3/linear.app.ico"
+markdown: "## Details\n\n- Vendor: Linear\n\n## Links\n\n- Website: <https://linear.app/startups>\n"
+updated_at: "2026-12-07 17:26"

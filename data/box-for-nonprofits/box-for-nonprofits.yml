@@ -1,0 +1,11 @@
+name: "Box for Nonprofits"
+description: "Box's program for nonprofits."
+source_url: "https://www.box.com/nonprofit"
+category: "Nonprofit Programs"
+tags:
+  - "nonprofits"
+  - "discount"
+  - "storage"
+icon_url: "https://icons.duckduckgo.com/ip3/www.box.com.ico"
+markdown: "## Details\n\n- Vendor: Box\n\n## Links\n\n- Website: <https://www.box.com/nonprofit>\n"
+updated_at: "2026-12-07 17:26"

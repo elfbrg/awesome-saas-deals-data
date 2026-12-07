@@ -1,0 +1,11 @@
+name: "Canva for Education"
+description: "Canva's education offer for students and teachers."
+source_url: "https://www.canva.com/education/"
+category: "Education & Student Offers"
+tags:
+  - "students"
+  - "free-plan"
+  - "design"
+icon_url: "https://icons.duckduckgo.com/ip3/www.canva.com.ico"
+markdown: "## Details\n\n- Vendor: Canva\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://www.canva.com/education/>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,11 @@
+name: "Asana for Education"
+description: "Asana gives education customers a discount on its work management platform."
+source_url: "https://asana.com/industry/education"
+category: "Education & Student Offers"
+tags:
+  - "students"
+  - "discount"
+  - "project-management"
+icon_url: "https://icons.duckduckgo.com/ip3/asana.com.ico"
+markdown: "## Details\n\n- Offer: 50% off\n- Vendor: Asana\n\n## Links\n\n- Website: <https://asana.com/industry/education>\n"
+updated_at: "2026-12-07 17:26"

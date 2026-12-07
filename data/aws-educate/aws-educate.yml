@@ -1,0 +1,11 @@
+name: "AWS Educate"
+description: "AWS Educate offers free cloud learning content for students and educators."
+source_url: "https://aws.amazon.com/education/awseducate/"
+category: "Education & Student Offers"
+tags:
+  - "students"
+  - "free-plan"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/aws.amazon.com.ico"
+markdown: "## Details\n\n- Offer: Free cloud skills training\n- Vendor: Amazon Web Services\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://aws.amazon.com/education/awseducate/>\n"
+updated_at: "2026-12-07 17:26"

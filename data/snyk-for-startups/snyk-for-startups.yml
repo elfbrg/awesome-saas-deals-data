@@ -1,0 +1,10 @@
+name: "Snyk for Startups"
+description: "Snyk's page for startups about its developer security platform."
+source_url: "https://snyk.io/startups/"
+category: "Startup Programs & Credits"
+tags:
+  - "startups"
+  - "security"
+icon_url: "https://icons.duckduckgo.com/ip3/snyk.io.ico"
+markdown: "## Details\n\n- Vendor: Snyk\n\n## Links\n\n- Website: <https://snyk.io/startups/>\n"
+updated_at: "2026-12-07 17:26"

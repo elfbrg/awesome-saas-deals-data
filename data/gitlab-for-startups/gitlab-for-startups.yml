@@ -1,0 +1,11 @@
+name: "GitLab for Startups"
+description: "GitLab gives early-stage startups a free license for its top tier in the first year and a discount in the second."
+source_url: "https://about.gitlab.com/solutions/startups/"
+category: "Startup Programs & Credits"
+tags:
+  - "startups"
+  - "free-plan"
+  - "devops"
+icon_url: "https://icons.duckduckgo.com/ip3/about.gitlab.com.ico"
+markdown: "## Details\n\n- Offer: A free Ultimate license for year one\n- Who qualifies: Seed-stage startups with up to $5M in external funding, new customers\n- Vendor: GitLab\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://about.gitlab.com/solutions/startups/>\n"
+updated_at: "2026-12-07 17:26"

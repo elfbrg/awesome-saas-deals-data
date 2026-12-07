@@ -1,0 +1,11 @@
+name: "Atlassian Open Source Licenses"
+description: "Atlassian's request for free licenses for open source projects."
+source_url: "https://www.atlassian.com/software/views/open-source-license-request"
+category: "Open-Source Project Programs"
+tags:
+  - "open-source"
+  - "free-plan"
+  - "project-management"
+icon_url: "https://icons.duckduckgo.com/ip3/www.atlassian.com.ico"
+markdown: "## Details\n\n- Vendor: Atlassian\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://www.atlassian.com/software/views/open-source-license-request>\n"
+updated_at: "2026-12-07 17:26"

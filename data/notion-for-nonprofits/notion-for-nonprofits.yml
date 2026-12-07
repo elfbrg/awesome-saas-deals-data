@@ -1,0 +1,11 @@
+name: "Notion for Nonprofits"
+description: "Notion offers eligible nonprofits a discount on its Business plan."
+source_url: "https://www.notion.com/nonprofits"
+category: "Nonprofit Programs"
+tags:
+  - "nonprofits"
+  - "discount"
+  - "productivity"
+icon_url: "https://icons.duckduckgo.com/ip3/www.notion.com.ico"
+markdown: "## Details\n\n- Offer: 50% off the Business plan\n- Vendor: Notion\n\n## Links\n\n- Website: <https://www.notion.com/nonprofits>\n"
+updated_at: "2026-12-07 17:26"

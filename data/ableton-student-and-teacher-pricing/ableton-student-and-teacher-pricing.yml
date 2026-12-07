@@ -1,0 +1,10 @@
+name: "Ableton Student and Teacher Pricing"
+description: "Ableton's discounted pricing for students and teachers."
+source_url: "https://www.ableton.com/en/shop/education/"
+category: "Education & Student Offers"
+tags:
+  - "students"
+  - "discount"
+icon_url: "https://icons.duckduckgo.com/ip3/www.ableton.com.ico"
+markdown: "## Details\n\n- Vendor: Ableton\n\n## Links\n\n- Website: <https://www.ableton.com/en/shop/education/>\n"
+updated_at: "2026-12-07 17:26"

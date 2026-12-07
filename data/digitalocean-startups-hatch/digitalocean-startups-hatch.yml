@@ -1,0 +1,11 @@
+name: "DigitalOcean Startups (Hatch)"
+description: "DigitalOcean's startup program offers credits and support for early-stage companies on its cloud."
+source_url: "https://www.digitalocean.com/startups"
+category: "Cloud & Infrastructure Credits"
+tags:
+  - "startups"
+  - "credits"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.digitalocean.com.ico"
+markdown: "## Details\n\n- Vendor: DigitalOcean\n\n## Links\n\n- Website: <https://www.digitalocean.com/startups>\n"
+updated_at: "2026-12-07 17:26"

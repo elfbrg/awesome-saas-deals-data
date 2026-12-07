@@ -1,0 +1,10 @@
+name: "Docker-Sponsored Open Source"
+description: "Docker's program for open source projects on Docker Hub."
+source_url: "https://www.docker.com/community/open-source/application/"
+category: "Open-Source Project Programs"
+tags:
+  - "open-source"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.docker.com.ico"
+markdown: "## Details\n\n- Vendor: Docker\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://www.docker.com/community/open-source/application/>\n"
+updated_at: "2026-12-07 17:26"

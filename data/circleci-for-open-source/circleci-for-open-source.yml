@@ -1,0 +1,10 @@
+name: "CircleCI for Open Source"
+description: "CircleCI's plan for open source projects."
+source_url: "https://circleci.com/open-source/"
+category: "Open-Source Project Programs"
+tags:
+  - "open-source"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/circleci.com.ico"
+markdown: "## Details\n\n- Offer: Free CI/CD for open source projects\n- Vendor: CircleCI\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://circleci.com/open-source/>\n"
+updated_at: "2026-12-07 17:26"

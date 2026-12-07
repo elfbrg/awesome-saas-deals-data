@@ -1,0 +1,11 @@
+name: "Heroku for GitHub Students"
+description: "Heroku gives student pack members monthly platform credits for two years."
+source_url: "https://www.heroku.com/github-students/"
+category: "Education & Student Offers"
+tags:
+  - "students"
+  - "credits"
+  - "hosting"
+icon_url: "https://icons.duckduckgo.com/ip3/www.heroku.com.ico"
+markdown: "## Details\n\n- Offer: $13 per month in platform credits for 24 months\n- Who qualifies: GitHub Student Developer Pack members\n- Vendor: Heroku\n\n## Links\n\n- Website: <https://www.heroku.com/github-students/>\n"
+updated_at: "2026-12-07 17:26"

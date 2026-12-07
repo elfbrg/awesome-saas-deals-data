@@ -1,0 +1,6 @@
+- url: "https://aws.amazon.com/startups/credits/"
+  title: "Vendors' own startup, education, nonprofit and open-source program pages (each item's source_url)"
+  license: "n/a (facts only, descriptions written independently)"
+- url: "https://github.com/dakshshah96/awesome-startup-credits"
+  title: "Awesome Startup Credits (names used for discovery only)"
+  license: "none"

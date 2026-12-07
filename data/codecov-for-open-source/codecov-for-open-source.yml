@@ -1,0 +1,11 @@
+name: "Codecov for Open Source"
+description: "Codecov's page on free coverage reporting for open source projects."
+source_url: "https://about.codecov.io/for/open-source/"
+category: "Open-Source Project Programs"
+tags:
+  - "open-source"
+  - "free-plan"
+  - "testing"
+icon_url: "https://icons.duckduckgo.com/ip3/about.codecov.io.ico"
+markdown: "## Details\n\n- Offer: Free for open source projects\n- Vendor: Codecov\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://about.codecov.io/for/open-source/>\n"
+updated_at: "2026-12-07 17:26"

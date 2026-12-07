@@ -1,0 +1,11 @@
+name: "NVIDIA Academic Grant Program"
+description: "NVIDIA's program that supports faculty research projects with computing resources."
+source_url: "https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/"
+category: "Education & Student Offers"
+tags:
+  - "research"
+  - "credits"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/www.nvidia.com.ico"
+markdown: "## Details\n\n- Who qualifies: Full-time faculty at accredited research institutions\n- Vendor: NVIDIA\n\n## Links\n\n- Website: <https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/>\n"
+updated_at: "2026-12-07 17:26"

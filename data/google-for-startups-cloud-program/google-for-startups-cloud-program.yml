@@ -1,0 +1,11 @@
+name: "Google for Startups Cloud Program"
+description: "Google Cloud's program provides cloud credits and support to eligible startups."
+source_url: "https://cloud.google.com/startup"
+category: "Cloud & Infrastructure Credits"
+tags:
+  - "startups"
+  - "credits"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/cloud.google.com.ico"
+markdown: "## Details\n\n- Vendor: Google Cloud\n\n## Links\n\n- Website: <https://cloud.google.com/startup>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,10 @@
+name: "Namecheap Education Program"
+description: "Namecheap's program offers students a free domain name."
+source_url: "https://nc.me/"
+category: "Education & Student Offers"
+tags:
+  - "students"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/nc.me.ico"
+markdown: "## Details\n\n- Offer: Free domains for students\n- Vendor: Namecheap\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://nc.me/>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,11 @@
+name: "Adobe Creative Cloud for Students"
+description: "Adobe's student and teacher pricing for Creative Cloud Pro."
+source_url: "https://www.adobe.com/education/students/creativecloud.html"
+category: "Education & Student Offers"
+tags:
+  - "students"
+  - "discount"
+  - "design"
+icon_url: "https://icons.duckduckgo.com/ip3/www.adobe.com.ico"
+markdown: "## Details\n\n- Who qualifies: Students and teachers\n- Vendor: Adobe\n\n## Links\n\n- Website: <https://www.adobe.com/education/students/creativecloud.html>\n"
+updated_at: "2026-12-07 17:26"

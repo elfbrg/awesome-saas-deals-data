@@ -1,0 +1,11 @@
+name: "AWS Activate"
+description: "AWS Activate gives eligible startups credits for AWS services together with technical support."
+source_url: "https://aws.amazon.com/startups/credits/"
+category: "Cloud & Infrastructure Credits"
+tags:
+  - "startups"
+  - "credits"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/aws.amazon.com.ico"
+markdown: "## Details\n\n- Offer: Up to $200K in AWS Activate credits\n- Vendor: Amazon Web Services\n\n## Links\n\n- Website: <https://aws.amazon.com/startups/credits/>\n"
+updated_at: "2026-12-07 17:26"

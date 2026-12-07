@@ -1,0 +1,11 @@
+name: "Azure for Students"
+description: "Azure for Students gives students access to cloud services and developer tools plus $100 in credits for building apps and exploring AI and data science."
+source_url: "https://azure.microsoft.com/en-us/free/students"
+category: "Education & Student Offers"
+tags:
+  - "students"
+  - "free-plan"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/azure.microsoft.com.ico"
+markdown: "## Details\n\n- Offer: Free Azure access for students, no credit card required\n- Who qualifies: Students with a school email\n- Vendor: Microsoft\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://azure.microsoft.com/en-us/free/students>\n"
+updated_at: "2026-12-07 17:26"

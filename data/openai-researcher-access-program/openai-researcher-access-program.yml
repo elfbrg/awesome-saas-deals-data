@@ -1,0 +1,12 @@
+name: "OpenAI Researcher Access Program"
+description: "A program that provides API credits to researchers whose projects fit its stated areas."
+source_url: "https://openai.com/form/researcher-access-program/"
+category: "AI & API Credits"
+tags:
+  - "research"
+  - "credits"
+  - "api"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/openai.com.ico"
+markdown: "## Details\n\n- Who qualifies: Researchers studying areas related to its products\n- Vendor: OpenAI\n\n## Links\n\n- Website: <https://openai.com/form/researcher-access-program/>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,10 @@
+name: "AppSumo"
+description: "Marketplace for lifetime software deals aimed at entrepreneurs, with tools that carry no monthly fee."
+source_url: "https://appsumo.com/"
+category: "Deal Marketplaces"
+tags:
+  - "marketplace"
+  - "lifetime-deals"
+icon_url: "https://icons.duckduckgo.com/ip3/appsumo.com.ico"
+markdown: "## Details\n\n- Vendor: AppSumo\n\n## Links\n\n- Website: <https://appsumo.com/>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,10 @@
+name: "Apollo for Startups"
+description: "Apollo.io's startup page offers a discount on its sales prospecting and outreach platform."
+source_url: "https://www.apollo.io/startups"
+category: "Startup Programs & Credits"
+tags:
+  - "startups"
+  - "discount"
+icon_url: "https://icons.duckduckgo.com/ip3/www.apollo.io.ico"
+markdown: "## Details\n\n- Offer: 50% startup discount\n- Vendor: Apollo.io\n\n## Links\n\n- Website: <https://www.apollo.io/startups>\n"
+updated_at: "2026-12-07 17:26"

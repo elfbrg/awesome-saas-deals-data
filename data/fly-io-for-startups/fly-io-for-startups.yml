@@ -1,0 +1,11 @@
+name: "Fly.io for Startups"
+description: "Fly.io offers credits for running virtual machines to eligible startups."
+source_url: "https://fly.io/startups/"
+category: "Cloud & Infrastructure Credits"
+tags:
+  - "startups"
+  - "credits"
+  - "hosting"
+icon_url: "https://icons.duckduckgo.com/ip3/fly.io.ico"
+markdown: "## Details\n\n- Offer: $15,000 in credits\n- Who qualifies: Seed or Series A startups backed by a venture firm or accelerator\n- Vendor: Fly.io\n\n## Links\n\n- Website: <https://fly.io/startups/>\n"
+updated_at: "2026-12-07 17:26"

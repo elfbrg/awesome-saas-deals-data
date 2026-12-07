@@ -1,0 +1,11 @@
+name: "NVIDIA Inception"
+description: "NVIDIA's free program for startups building with AI, with technical training, partner offers and free cloud credits from partners."
+source_url: "https://www.nvidia.com/en-us/startups/"
+category: "Startup Programs & Credits"
+tags:
+  - "startups"
+  - "ai-powered"
+  - "credits"
+icon_url: "https://icons.duckduckgo.com/ip3/www.nvidia.com.ico"
+markdown: "## Details\n\n- Vendor: NVIDIA\n\n## Links\n\n- Website: <https://www.nvidia.com/en-us/startups/>\n"
+updated_at: "2026-12-07 17:26"

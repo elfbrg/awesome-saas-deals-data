@@ -1,0 +1,10 @@
+name: "StackSocial"
+description: "A marketplace for software and tech deals."
+source_url: "https://stacksocial.com/"
+category: "Deal Marketplaces"
+tags:
+  - "marketplace"
+  - "discount"
+icon_url: "https://icons.duckduckgo.com/ip3/stacksocial.com.ico"
+markdown: "## Links\n\n- Website: <https://stacksocial.com/>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,11 @@
+name: "Postmark Bootstrapper Offer"
+description: "Postmark offers bootstrapped startups a credit toward transactional email costs when they start a trial."
+source_url: "https://postmarkapp.com/for/bootstrapped-startups"
+category: "Startup Programs & Credits"
+tags:
+  - "startups"
+  - "credits"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/postmarkapp.com.ico"
+markdown: "## Details\n\n- Offer: $75 toward email costs\n- Vendor: Postmark\n\n## Links\n\n- Website: <https://postmarkapp.com/for/bootstrapped-startups>\n"
+updated_at: "2026-12-07 17:26"

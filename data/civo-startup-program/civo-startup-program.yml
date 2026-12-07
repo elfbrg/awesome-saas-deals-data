@@ -1,0 +1,11 @@
+name: "Civo Startup Program"
+description: "Civo's startup program gives credits, technical guidance and partner connections."
+source_url: "https://www.civo.com/startups"
+category: "Cloud & Infrastructure Credits"
+tags:
+  - "startups"
+  - "credits"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.civo.com.ico"
+markdown: "## Details\n\n- Offer: Cloud credits from $1,000 up to $50,000\n- Vendor: Civo\n\n## Links\n\n- Website: <https://www.civo.com/startups>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,10 @@
+name: "PagerDuty for Startups"
+description: "PagerDuty offers eligible startups six months of its incident response platform at no cost, with no credit card required."
+source_url: "https://www.pagerduty.com/startups/"
+category: "Startup Programs & Credits"
+tags:
+  - "startups"
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.pagerduty.com.ico"
+markdown: "## Details\n\n- Offer: 6 months free\n- Vendor: PagerDuty\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://www.pagerduty.com/startups/>\n"
+updated_at: "2026-12-07 17:26"

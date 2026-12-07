@@ -1,0 +1,11 @@
+name: "Aiven for Startups"
+description: "Aiven gives startups credits for its managed data infrastructure, with the amount set by funding stage."
+source_url: "https://aiven.io/startups"
+category: "Startup Programs & Credits"
+tags:
+  - "startups"
+  - "credits"
+  - "database"
+icon_url: "https://icons.duckduckgo.com/ip3/aiven.io.ico"
+markdown: "## Details\n\n- Offer: Up to $100,000 in credits over 12 months\n- Vendor: Aiven\n\n## Links\n\n- Website: <https://aiven.io/startups>\n"
+updated_at: "2026-12-07 17:26"

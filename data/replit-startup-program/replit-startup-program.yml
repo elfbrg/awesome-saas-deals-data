@@ -1,0 +1,11 @@
+name: "Replit Startup Program"
+description: "Replit's startup program provides credits for its browser-based development and hosting platform."
+source_url: "https://replit.com/startups"
+category: "Startup Programs & Credits"
+tags:
+  - "startups"
+  - "credits"
+  - "developer-tools"
+icon_url: "https://icons.duckduckgo.com/ip3/replit.com.ico"
+markdown: "## Details\n\n- Offer: Up to $25K in credits\n- Vendor: Replit\n\n## Links\n\n- Website: <https://replit.com/startups>\n"
+updated_at: "2026-12-07 17:26"

@@ -1,0 +1,11 @@
+name: "GitHub Copilot for Open Source Maintainers"
+description: "GitHub offers free Copilot Pro to eligible open source maintainers and teachers."
+source_url: "https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-teachers-and-os-maintainers"
+category: "Open-Source Project Programs"
+tags:
+  - "open-source"
+  - "free-plan"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/docs.github.com.ico"
+markdown: "## Details\n\n- Offer: Free Copilot Pro access\n- Who qualifies: Teachers and open source maintainers\n- Vendor: GitHub\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-teachers-and-os-maintainers>\n"
+updated_at: "2026-12-07 17:26"

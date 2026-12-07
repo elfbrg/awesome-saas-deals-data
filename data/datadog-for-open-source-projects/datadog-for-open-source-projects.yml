@@ -1,0 +1,11 @@
+name: "Datadog for Open Source Projects"
+description: "Datadog's program for open source projects."
+source_url: "https://www.datadoghq.com/partner/open-source/"
+category: "Open-Source Project Programs"
+tags:
+  - "open-source"
+  - "free-plan"
+  - "monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/www.datadoghq.com.ico"
+markdown: "## Details\n\n- Vendor: Datadog\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://www.datadoghq.com/partner/open-source/>\n"
+updated_at: "2026-12-07 17:26"

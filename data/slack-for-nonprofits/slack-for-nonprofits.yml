@@ -1,0 +1,11 @@
+name: "Slack for Nonprofits"
+description: "Slack's nonprofit discount applies to its paid plans for eligible organizations."
+source_url: "https://slack.com/help/articles/204368833-Apply-for-the-Slack-for-Nonprofits-discount"
+category: "Nonprofit Programs"
+tags:
+  - "nonprofits"
+  - "discount"
+  - "communication"
+icon_url: "https://icons.duckduckgo.com/ip3/slack.com.ico"
+markdown: "## Details\n\n- Offer: Free Pro upgrade for workspaces up to 250 members, 85% discount above that\n- Vendor: Slack\n\n## Links\n\n- Website: <https://slack.com/help/articles/204368833-Apply-for-the-Slack-for-Nonprofits-discount>\n"
+updated_at: "2026-12-07 17:26"

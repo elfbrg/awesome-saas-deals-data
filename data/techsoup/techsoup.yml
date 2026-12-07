@@ -1,0 +1,10 @@
+name: "TechSoup"
+description: "A nonprofit that connects other nonprofits with donated and discounted technology and software."
+source_url: "https://www.techsoup.org/"
+category: "Nonprofit Programs"
+tags:
+  - "nonprofits"
+  - "marketplace"
+icon_url: "https://icons.duckduckgo.com/ip3/www.techsoup.org.ico"
+markdown: "## Details\n\n- Vendor: TechSoup\n\n## Links\n\n- Website: <https://www.techsoup.org/>\n"
+updated_at: "2026-12-07 17:26"

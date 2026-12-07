@@ -1,0 +1,11 @@
+name: "Tableau for Students"
+description: "Tableau's free academic offer for students."
+source_url: "https://www.tableau.com/academic/students"
+category: "Education & Student Offers"
+tags:
+  - "students"
+  - "free-plan"
+  - "analytics"
+icon_url: "https://icons.duckduckgo.com/ip3/www.tableau.com.ico"
+markdown: "## Details\n\n- Who qualifies: Students\n- Vendor: Tableau\n\n## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://www.tableau.com/academic/students>\n"
+updated_at: "2026-12-07 17:26"

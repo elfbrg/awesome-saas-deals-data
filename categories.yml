@@ -1,0 +1,14 @@
+- id: startup-programs-and-credits
+  name: "Startup Programs & Credits"
+- id: cloud-and-infrastructure-credits
+  name: "Cloud & Infrastructure Credits"
+- id: ai-and-api-credits
+  name: "AI & API Credits"
+- id: education-and-student-offers
+  name: "Education & Student Offers"
+- id: nonprofit-programs
+  name: "Nonprofit Programs"
+- id: open-source-project-programs
+  name: "Open-Source Project Programs"
+- id: deal-marketplaces
+  name: "Deal Marketplaces"

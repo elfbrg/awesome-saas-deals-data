@@ -1,0 +1,62 @@
+- id: ai-powered
+  name: "AI-Powered"
+- id: analytics
+  name: "Analytics"
+- id: api
+  name: "API"
+- id: authentication
+  name: "Authentication"
+- id: cloud
+  name: "Cloud"
+- id: collaboration
+  name: "Collaboration"
+- id: communication
+  name: "Communication"
+- id: credits
+  name: "Credits"
+- id: crm
+  name: "CRM"
+- id: customer-support
+  name: "Customer Support"
+- id: database
+  name: "Database"
+- id: design
+  name: "Design"
+- id: developer-tools
+  name: "Developer Tools"
+- id: devops
+  name: "DevOps"
+- id: discount
+  name: "Discount"
+- id: free-plan
+  name: "Free Plan"
+- id: hosting
+  name: "Hosting"
+- id: lifetime-deals
+  name: "Lifetime Deals"
+- id: marketplace
+  name: "Marketplace"
+- id: monitoring
+  name: "Monitoring"
+- id: nonprofits
+  name: "Nonprofits"
+- id: open-source
+  name: "Open Source"
+- id: productivity
+  name: "Productivity"
+- id: project-management
+  name: "Project Management"
+- id: research
+  name: "Research"
+- id: security
+  name: "Security"
+- id: startups
+  name: "Startups"
+- id: storage
+  name: "Storage"
+- id: students
+  name: "Students"
+- id: subscription
+  name: "Subscription"
+- id: testing
+  name: "Testing"
